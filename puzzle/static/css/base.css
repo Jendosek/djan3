@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Share+Tech+Mono&display=swap');
+
+:root {
+    --bg: #0a0a0a;
+    --bg-light: #111115;
+    --green: #00ff41;
+    --green-dim: #00802a;
+    --red: #ff2a2a;
+    --yellow: #f0e030;
+    --cyan: #00e5ff;
+    --text: #b0b0b0;
+    --text-dim: #505050;
+    --font: 'Fira Code', 'Share Tech Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.blink {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.dim {
+    opacity: 0.4;
+}
+
+::selection {
+    background: var(--green);
+    color: var(--bg);
+}

@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Cipher{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle4.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://cipher</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> DECRYPTION ATTEMPT: "{{ answer }}"</p>
+
+        {% if correct %}
+
+        <div class="fragment-reveal">
+            <p class="fragment-label">> MESSAGE DECRYPTED. FRAGMENT #4:</p>
+            <p class="fragment-fake">ECHO</p>
+        </div>
+
+        <p class="terminal-line success">> Every code can be broken.</p>
+
+        <div class="next-clue">
+            <p class="terminal-line dim">> four down. one to go.</p>
+            <p class="terminal-line dim">> final: the archive holds the last fragment.</p>
+            <p class="terminal-line dim">> /archive/YEAR/MONTH/</p>
+            <p class="terminal-line dim">> the clues are already in your hands. look back.</p>
+        </div>
+
+        {% else %}
+
+        <div class="error-block">
+            <p class="error-line">> DECRYPTION FAILED</p>
+            <p class="error-line">> "{{ answer }}" does not match the original message</p>
+            <p class="error-line dim">> each letter was shifted forward. reverse the process.</p>
+        </div>
+
+        {% endif %}
+    </div>
+</div>
+
+{% endblock %}

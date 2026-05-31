@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Archive{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle5.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://archive</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> ARCHIVE ACCESS: /archive/{{ year }}/{{ month }}/</p>
+
+        {% if correct %}
+
+        <div class="fragment-reveal">
+            <p class="fragment-label">> ARCHIVE UNLOCKED. FRAGMENT #5:</p>
+            <p class="fragment-fake">2041</p>
+        </div>
+
+        <p class="terminal-line success">> Data never lies. People do.</p>
+
+        <div class="final-clue">
+            <p class="terminal-line">> ALL 5 FRAGMENTS COLLECTED:</p>
+            <div class="fragments-list">
+                <span class="frag">#1 NEON</span>
+                <span class="frag">#2 32</span>
+                <span class="frag">#3 VOID</span>
+                <span class="frag">#4 ECHO</span>
+                <span class="frag">#5 2041</span>
+            </div>
+            <p class="terminal-line dim">> return to the gateway. enter the password.</p>
+            <p class="terminal-line dim">> but ask yourself: are these really the answer?</p>
+        </div>
+
+        {% else %}
+
+        <div class="error-block">
+            <p class="error-line">> ARCHIVE NOT FOUND: {{ year }}/{{ month }}</p>
+            <p class="error-line">> INVALID DATE</p>
+            <p class="error-line dim">> the date is scattered across previous puzzles. look back.</p>
+        </div>
+
+        {% endif %}
+    </div>
+</div>
+
+{% endblock %}

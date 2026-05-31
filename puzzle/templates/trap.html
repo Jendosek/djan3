@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}Nice try{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://honeypot</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line" style="color: var(--red);">> NICE TRY</p>
+        <p class="terminal-line">> this is not the way</p>
+        <p class="terminal-line">> you think brute force works here?</p>
+        <p class="terminal-line dim">> go back. think. the answer is never obvious.</p>
+        <p class="terminal-line dim">> ...</p>
+        <p class="terminal-line dim">> or is it?</p>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Sequence{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle2.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://sequence</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> INTERCEPTED TRANSMISSION</p>
+        <p class="terminal-line">> DECODING...</p>
+
+        <div class="binary-block">
+            <p class="binary-label">> SIGNAL:</p>
+            <div class="binary-code">
+                <span class="bit on">0</span>
+                <span class="bit on">0</span>
+                <span class="bit on">1</span>
+                <span class="bit off">0</span>
+                <span class="bit off">0</span>
+                <span class="bit off">0</span>
+                <span class="bit off">0</span>
+                <span class="bit off">0</span>
+            </div>
+            <p class="binary-hint">> 8 bits. one number. put it in the path.</p>
+        </div>
+
+        <p class="terminal-line">> YOUR INPUT: /sequence/<span class="input-number">{{ number }}</span>/</p>
+
+        {% if correct %}
+
+        <div class="fragment-reveal">
+            <p class="fragment-label">> TRANSMISSION DECODED. FRAGMENT #2:</p>
+            <p class="fragment-fake">32</p>
+        </div>
+
+        <p class="terminal-line success">> Reality is numbers. Numbers are truth.</p>
+
+        <p class="terminal-line dim" style="opacity: 0.15">> log: transmission dated month 07</p>
+
+        <div class="next-clue">
+            <p class="terminal-line dim">> two down. three to go.</p>
+            <p class="terminal-line dim">> next: stare into the /void/</p>
+            <p class="terminal-line dim">> but is the void truly empty?</p>
+        </div>
+
+        {% else %}
+
+        <div class="error-block">
+            <p class="error-line">> DECODING FAILED</p>
+            <p class="error-line">> {{ number }} is not the signal</p>
+            <p class="error-line dim">> convert binary to decimal. the machine speaks in 0 and 1.</p>
+        </div>
+
+        {% endif %}
+    </div>
+</div>
+
+{% endblock %}

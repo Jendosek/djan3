@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle3.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="void-container">
+    <div class="void-visible">
+        <p class="void-blink">_</p>
+    </div>
+
+    <div class="void-hidden">
+        <p>> you found the void.</p>
+        <p>> not everything invisible is empty.</p>
+        <p>> FRAGMENT #3: VOID</p>
+        <p>&nbsp;</p>
+        <p>> Eyes see what minds ignore.</p>
+        <p>&nbsp;</p>
+        <p>> the archive remembers. year 2041.</p>
+        <p>&nbsp;</p>
+        <p>> three down. two to go.</p>
+        <p>> next: a message was intercepted at /cipher/</p>
+        <p>> caesar knew the way. 3 steps forward, 3 steps back.</p>
+    </div>
+</div>
+
+{% endblock %}

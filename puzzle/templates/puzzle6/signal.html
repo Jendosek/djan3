@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Signal{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle6.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://signal</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> UNKNOWN SIGNAL DETECTED</p>
+        <p class="terminal-line">> ORIGIN: UNDERGROUND NETWORK</p>
+        <p class="terminal-line">> ENCODING: MORSE</p>
+        <p class="terminal-line">> ...</p>
+
+        <div class="morse-block">
+            <div class="morse-line">
+                <span class="morse-char">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </span>
+                <span class="morse-char">
+                    <span class="dot"></span>
+                    <span class="dash"></span>
+                </span>
+                <span class="morse-char">
+                    <span class="dash"></span>
+                    <span class="dot"></span>
+                    <span class="dash"></span>
+                    <span class="dot"></span>
+                </span>
+                <span class="morse-char">
+                    <span class="dash"></span>
+                    <span class="dot"></span>
+                    <span class="dash"></span>
+                </span>
+            </div>
+
+            <div class="morse-text">
+                <span>···· </span>
+                <span>·— </span>
+                <span>—·—· </span>
+                <span>—·—</span>
+            </div>
+        </div>
+
+        <div class="morse-ref">
+            <p class="terminal-line dim">> PARTIAL MORSE REFERENCE:</p>
+            <div class="ref-grid">
+                <span>A ·—</span>
+                <span>B —···</span>
+                <span>C —·—·</span>
+                <span>D —··</span>
+                <span>E ·</span>
+                <span>F ··—·</span>
+                <span>G ——·</span>
+                <span>H ····</span>
+                <span>I ··</span>
+                <span>J ·———</span>
+                <span>K —·—</span>
+                <span>L ·—··</span>
+                <span>M ——</span>
+            </div>
+        </div>
+
+        <div class="next-clue">
+            <p class="terminal-line dim">> decode the signal.</p>
+            <p class="terminal-line dim">> enter at /signal/your-answer/</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

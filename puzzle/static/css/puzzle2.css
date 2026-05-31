@@ -1,0 +1,104 @@
+.binary-block {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid #1a1a1a;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.binary-label {
+    color: var(--green);
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.binary-code {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    padding: 1.5rem 0;
+}
+
+.bit {
+    font-size: 2.5rem;
+    font-weight: 700;
+    width: 50px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #222;
+    transition: all 0.3s;
+}
+
+.bit.on {
+    color: var(--green);
+    text-shadow: 0 0 15px var(--green);
+    border-color: var(--green-dim);
+    background: rgba(0, 255, 65, 0.05);
+}
+
+.bit.off {
+    color: var(--text-dim);
+    border-color: #1a1a1a;
+}
+
+.binary-hint {
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    margin-top: 1rem;
+}
+
+.input-number {
+    color: var(--yellow);
+    font-weight: 700;
+}
+
+.fragment-reveal {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid var(--green-dim);
+    background: rgba(0, 255, 65, 0.03);
+}
+
+.fragment-label {
+    color: var(--green);
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.fragment-fake {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cyan);
+    letter-spacing: 0.3em;
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+}
+
+.success {
+    color: var(--green);
+    opacity: 0.6;
+    font-style: italic;
+}
+
+.next-clue {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #1a1a1a;
+}
+
+.error-block {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-left: 2px solid var(--red);
+    background: rgba(255, 42, 42, 0.05);
+}
+
+.error-line {
+    color: var(--red);
+    font-size: 0.85rem;
+}
+
+.error-block .dim {
+    color: var(--yellow);
+    opacity: 0.6;
+}

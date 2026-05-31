@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Signal{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle6.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://signal</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> DECODING: "{{ code }}"</p>
+
+        {% if correct %}
+
+        <div class="success-block">
+            <p class="terminal-line">> SIGNAL DECODED</p>
+            <p class="terminal-line">> ...</p>
+            <p class="terminal-line">> CONNECTION ESTABLISHED WITH UNDERGROUND</p>
+            <p class="terminal-line">> ...</p>
+            <p class="decoded-word">H.A.C.K.</p>
+            <p class="terminal-line">> ...</p>
+            <p class="terminal-line dim">> "we are still here."</p>
+            <p class="terminal-line dim">> "the corps think they won."</p>
+            <p class="terminal-line dim">> "they haven't."</p>
+            <p class="terminal-line dim">> "keep looking. keep questioning."</p>
+            <p class="terminal-line dim">> "there are more signals."</p>
+            <p class="terminal-line">> ...</p>
+            <p class="terminal-line" style="color: var(--green);">> TRANSMISSION ENDED</p>
+        </div>
+
+        {% else %}
+
+        <div class="error-block">
+            <p class="error-line">> SIGNAL MISMATCH</p>
+            <p class="error-line">> "{{ code }}" is not the decoded message</p>
+            <p class="error-line dim">> dots are short. dashes are long. each group is a letter.</p>
+        </div>
+
+        {% endif %}
+    </div>
+</div>
+
+{% endblock %}

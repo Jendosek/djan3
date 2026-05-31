@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}???{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle1.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://nobody</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> LOCATION FOUND: /nobody/</p>
+        <p class="terminal-line">> YOU LOOKED WHERE NOBODY LOOKS</p>
+
+        <div class="fragment-reveal">
+            <p class="fragment-label">> FRAGMENT #1 RECOVERED:</p>
+            <p class="fragment-fake">NEON</p>
+        </div>
+
+        <p class="terminal-line success">> Find what's hidden in plain sight.</p>
+
+        <div class="next-clue">
+            <p class="terminal-line dim">> one down. four to go.</p>
+            <p class="terminal-line dim">> next: follow the signal. 8 bits await.</p>
+            <p class="terminal-line dim">> put the decoded number in: /sequence/???/</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

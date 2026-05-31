@@ -1,0 +1,65 @@
+.fragment-reveal {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid var(--green-dim);
+    background: rgba(0, 255, 65, 0.03);
+}
+
+.fragment-label {
+    color: var(--green);
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.fragment-fake {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cyan);
+    letter-spacing: 0.3em;
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+}
+
+.success {
+    color: var(--green);
+    opacity: 0.6;
+    font-style: italic;
+}
+
+.final-clue {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(0, 229, 255, 0.15);
+    background: rgba(0, 229, 255, 0.03);
+}
+
+.fragments-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.frag {
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+}
+
+.error-block {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-left: 2px solid var(--red);
+    background: rgba(255, 42, 42, 0.05);
+}
+
+.error-line {
+    color: var(--red);
+    font-size: 0.85rem;
+}
+
+.error-block .dim {
+    color: var(--yellow);
+    opacity: 0.6;
+}

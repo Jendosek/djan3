@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Cipher{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/puzzle4.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://cipher</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> INTERCEPTED ENCRYPTED MESSAGE</p>
+        <p class="terminal-line">> CIPHER TYPE: CAESAR</p>
+        <p class="terminal-line">> ...</p>
+
+        <div class="cipher-block">
+            <p class="cipher-label">> ENCRYPTED MESSAGE:</p>
+            <p class="cipher-text">iuhhgrp</p>
+        </div>
+
+        <div class="cipher-hint">
+            <p class="terminal-line">> KNOWN SHIFT PATTERN:</p>
+            <div class="shift-table">
+                <div class="shift-row">
+                    <span class="shift-original">A</span>
+                    <span class="shift-arrow">→</span>
+                    <span class="shift-encoded">D</span>
+                </div>
+                <div class="shift-row">
+                    <span class="shift-original">B</span>
+                    <span class="shift-arrow">→</span>
+                    <span class="shift-encoded">E</span>
+                </div>
+                <div class="shift-row">
+                    <span class="shift-original">C</span>
+                    <span class="shift-arrow">→</span>
+                    <span class="shift-encoded">F</span>
+                </div>
+                <div class="shift-row">
+                    <span class="shift-original">?</span>
+                    <span class="shift-arrow">→</span>
+                    <span class="shift-encoded">?</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="next-clue">
+            <p class="terminal-line dim">> decode the message.</p>
+            <p class="terminal-line dim">> enter your answer: /cipher/your-answer/</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

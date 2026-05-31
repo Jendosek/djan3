@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Enter{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="terminal">
+
+    <div class="terminal-header">
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+        <span class="terminal-title">system://gateway</span>
+    </div>
+
+    <div class="terminal-body">
+        <p class="terminal-line">> SYSTEM ONLINE</p>
+        <p class="terminal-line">> AUTHORIZATION REQUIRED</p>
+        <p class="terminal-line">> ENTER PASSWORD TO PROCEED</p>
+        <p class="terminal-line dim">> hint: collect fragments. not everything is what it seems.</p>
+
+        <form action="{% url 'check' %}" method="POST" class="password-form">
+            {% csrf_token %}
+
+            <div class="input-line">
+                <span class="prompt">></span>
+                <input
+                    type="text"
+                    name="password"
+                    class="password-input"
+                    placeholder="_ _ _ _ _ _ _"
+                    autocomplete="off"
+                    autofocus
+                >
+            </div>
+
+            <button type="submit" class="submit-btn">[ENTER]</button>
+        </form>
+
+        {% if error %}
+        <div class="error-block">
+            <p class="error-line">> ACCESS DENIED</p>
+            <p class="error-line">> "{{ attempt }}" — INVALID PASSWORD</p>
+            <p class="error-line dim">> the fragments are noise. the MESSAGE is the signal.</p>
+            <p class="error-line dim">> what did each puzzle TELL you?</p>
+        </div>
+        {% endif %}
+
+        <div class="clue-section">
+            <p class="terminal-line dim">> ...</p>
+            <p class="terminal-line dim">> the first fragment hides where nobody looks</p>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

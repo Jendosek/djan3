@@ -1,0 +1,38 @@
+.void-container {
+    width: 100%;
+    max-width: 700px;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.void-visible {
+    text-align: center;
+}
+
+.void-blink {
+    font-size: 1.5rem;
+    color: var(--green);
+    animation: blink 1s step-end infinite;
+}
+
+.void-hidden {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.void-hidden p {
+    color: #0a0a0a;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    transition: color 0.3s;
+}
+
+::selection {
+    background: var(--green);
+    color: var(--bg);
+}
